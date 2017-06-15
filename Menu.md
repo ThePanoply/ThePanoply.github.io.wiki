@@ -1,6 +1,6 @@
 
 
-The menu is created with a combination of html, css and javascript. 
+The menu is created with a combination of html, css and javascript. Below is an example of usage.
 
 * The CSS mostly for the horizontal look. Without it you would have a still nice but vertical menu.
 * * <a href="https://github.com/grisner/ThePanoply.se/blob/master/css/menu.css">menu.css</a>
